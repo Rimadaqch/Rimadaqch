@@ -3,8 +3,6 @@
 🎓 PhD candidate at UM6P
 🛡️ Working at the intersection of Artificial Intelligence and Cybersecurity
 ⚡ Focused on proactive cyber defence — anticipating threats before they strike
-🤝 Open to research collaborations
-🛠️ Tech stack
 
 💻 Languages
 
