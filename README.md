@@ -1,9 +1,10 @@
-<h1 align="center">Hi, I'm Rima 👋</h1> <h3 align="center">PhD Candidate · AI × Cybersecurity</h3> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Artificial+Intelligence;Cybersecurity;Proactive+Cyber+Defence" alt="Typing SVG" /> </p> <p align="center"> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="https://scholar.google.com/citations?user=YOUR-ID"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/></a> <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> </p>
+<h1 align="center">Hi, I'm Rima 👋</h1> <h3 align="center">PhD Candidate · AI × Cybersecurity</h3> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Artificial+Intelligence;Cybersecurity;Proactive+Cyber+Defence" alt="Typing SVG" /> </p> <p align="center"> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="https://scholar.google.com/citations?user=YOUR-ID"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/></a> <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> </p>
 🧠 About me
 🎓 PhD candidate at UM6P
 🛡️ Working at the intersection of Artificial Intelligence and Cybersecurity
 ⚡ Focused on proactive cyber defence — anticipating threats before they strike
-
+🤝 Open to research collaborations
+🛠️ Tech stack
 
 💻 Languages
 
@@ -24,6 +25,6 @@
 🎨 Design & VR
 
 <p align="left"> <a href="https://unity.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/></a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/></a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/></a> </p>
-📊 GitHub stats
-<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rimadaqch&show_icons=true&theme=tokyonight&hide_border=true" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rimadaqch&layout=compact&theme=tokyonight&hide_border=true" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=Rimadaqch&theme=tokyonight&hide_border=true" /> </p>
+⚡ Activity
+<p align="center"> <img src="https://streak-stats.demolab.com?user=Rimadaqch&hide_border=true&background=0D1117&stroke=00FF9C&ring=00FF9C&fire=00FF9C&currStreakNum=FFFFFF&sideNums=00FF9C&currStreakLabel=00FF9C&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" /> </p>
 <p align="center"><i>Building AI that defends before attackers strike.</i> ⚡</p>
