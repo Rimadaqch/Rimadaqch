@@ -1,17 +1,9 @@
-<h1 align="center">Hi, I'm Rima 👋</h1> <h3 align="center">PhD Candidate in AI × Network Security @ UM6P · AI Movement</h3> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Teaching+models+to+understand+network+traffic;Representation+Learning+%7C+Cybersecurity;From+network+engineer+to+AI+researcher" alt="Typing SVG" /> </p> <p align="center"> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="https://scholar.google.com/citations?user=YOUR-ID"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/></a> <a href="mailto:YOUR-EMAIL@um6p.ma"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> </p>
+<h1 align="center">Hi, I'm Rima 👋</h1> <h3 align="center">PhD Candidate · AI × Cybersecurity</h3> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Artificial+Intelligence;Cybersecurity;Proactive+Cyber+Defence" alt="Typing SVG" /> </p> <p align="center"> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="https://scholar.google.com/citations?user=YOUR-ID"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/></a> <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> </p>
 🧠 About me
-🎓 PhD candidate at Mohammed VI Polytechnic University (UM6P), with the International Artificial Intelligence Center of Morocco — AI Movement
-🔬 Research: representation learning for network traffic — making encrypted & raw traffic understandable, efficient and secure for ML models
-🛡️ Before the PhD: Network & Cybersecurity Engineer at Neywork
-🤖 Also exploring attacks & defenses on agentic AI systems
-📍 Rabat, Morocco · 🌐 Arabic · French · English
-📄 Research highlights
-Project	What it is	Status
-HPAC-Rep	Security–Efficiency Trade-offs in Hierarchical Network-Traffic Representation — a hierarchical encoder for network traffic	✅ Accepted · TraCoCo'27 @ IEEE CCNC 2027, Las Vegas
-CANTER	A canonical packet codec: same meaning → same code. Canonical representations of packets for robust traffic learning	🚧 In progress
-
-Datasets I work with: CSE-CIC-IDS2018 · ISCX-VPN2016
-
+🎓 PhD candidate at UM6P
+🛡️ Working at the intersection of Artificial Intelligence and Cybersecurity
+⚡ Focused on proactive cyber defence — anticipating threats before they strike
+🤝 Open to research collaborations
 🛠️ Tech stack
 
 💻 Languages
@@ -33,10 +25,6 @@ Datasets I work with: CSE-CIC-IDS2018 · ISCX-VPN2016
 🎨 Design & VR
 
 <p align="left"> <a href="https://unity.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/></a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/></a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/></a> </p>
-🎓 Education
-PhD — AI for Network Traffic · UM6P / AI Movement (ongoing)
-Master — Artificial Intelligence & Virtual Reality · Ibn Tofail University, Kenitra
-Licence SMI — Ibn Tofail University, Kenitra
 📊 GitHub stats
 <p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=tokyonight&hide_border=true" /> </p>
-<p align="center"><i>"Same meaning, same code." — building AI that truly understands the network.</i> ⚡</p>
+<p align="center"><i>Building AI that defends before attackers strike.</i> ⚡</p>
